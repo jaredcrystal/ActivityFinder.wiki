@@ -3,16 +3,14 @@ We use two database schemas. One to store users, and one to store activities.
 ### User Schema:   
          
 {   
-    "_id": "user@emal.com",   
-    "activitiesLiked": ["Ice Skating"],   
-    "__v": 0,   
+    "_id": "user@emal.com",        
     "admin": false,   
     "email": "user@emal.com",   
     "password_hash": "$2a$10$CZC0emirkw4.tCvJEfUGfuSb/ss20oqU5t4H/n7xeS4kbyCRPvOUS",   
     "username": "User"    
 }   
            
-We use the email as the unique ID, since all emails must be unique. This also allows easy lookup by email. We then store the activities that a user has liked by the titles of the activities, the hash of the password, and a user's display name.
+We use the email as the unique ID, since all emails must be unique. This also allows easy lookup by email. We also store the hash of the password, and a user's display name.
    
 ### Activity Schema:   
 {   
@@ -31,8 +29,8 @@ We use the email as the unique ID, since all emails must be unique. This also al
         "cold",
         "date",
         "christmas"
-    ],   # 
-    "__v": 0   
+    ],    
+    "usersLiked": ["bob", "alice"]    
 }
 
-The id is stored as the title of the activity, to avoid duplicate activities. We then store all the information needed for displaying and searching through activities.
+The id is stored as the title of the activity, to avoid duplicate activities. We then store all the information needed for displaying and searching through activities. We store the users that have liked a particular activity so that we can use it to show which activities a user has liked when they are logged in.
