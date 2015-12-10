@@ -1,8 +1,6 @@
-
-## Database Schema: 
 We use two database schemas. One to store users, and one to store activities.   
 
-The user schema is as follows:   
+### User Schema:   
          
 {   
     "_id": "user@emal.com",   
@@ -16,7 +14,7 @@ The user schema is as follows:
            
 We use the email as the unique ID, since all emails must be unique. This also allows easy lookup by email. We then store the activities that a user has liked by the titles of the activities, the hash of the password, and a user's display name.
    
-The activity schema is as follows:   
+### Activity Schema:   
 {   
     "_id": "Ice Skating",   
     "title": "Ice Skating",   
