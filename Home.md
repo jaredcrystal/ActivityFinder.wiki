@@ -9,4 +9,4 @@ The main page features all of the submitted activities. Users can filter through
 After registering, users can submit activity ideas to the database, like activities, and comment on activities.
 
 
-Explain the purpose of the site and what functionality you implemented. Include a few relevant screenshots showing what the site can do, and write a short paragraph describing each one.
+# Explain the purpose of the site and what functionality you implemented. Include a few relevant screenshots showing what the site can do, and write a short paragraph describing each one.
